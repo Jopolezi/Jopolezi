@@ -54,4 +54,4 @@
 
 <p><em>That's it, thank you!</em></p>
 
-<img src="https://komarev.com/ghpvc/?username=Jopolezi&label=Profile%20views&color=orange&style=flat" alt="Jopolezi" />
+<img src="https://komarev.com/ghpvc/?username=Jopolezi&label=Profile%20views&color=black&style=flat" alt="Jopolezi" />
