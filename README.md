@@ -24,35 +24,46 @@
 
 <p><em><strong>Tech stacks</strong></em></p>
 
-<p><em>Programming languages</em>
-<img src="https://img.shields.io/badge/HTML5-05122A?style=flat&logo=html5&logoColor=E34F26" />
-<img src="https://img.shields.io/badge/CSS3-05122A?style=flat&logo=css3&logoColor=1572B6" />
-<img src="https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript&logoColor=F7DF1E" />
-</p>
-
-<p><em>Frameworks and libraries</em>
-<img src="https://img.shields.io/badge/React-05122A?style=flat&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Node.js-05122A?style=flat&logo=nodedotjs&logoColor=339933" />
-<img src="https://img.shields.io/badge/Express-05122A?style=flat&logo=express&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Sass%20(SCSS)-05122A?style=flat&logo=sass&logoColor=CC6699" />
-</p>
-
-<p><em>Database, cloud hosting and version control</em>
-<img src="https://img.shields.io/badge/MySQL-05122A?style=flat&logo=mysql&logoColor=4479A1" />
-<img src="https://img.shields.io/badge/SQLite-05122A?style=flat&logo=sqlite&logoColor=003B57" />
-<img src="https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/Git-05122A?style=flat&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github&logoColor=FFFFFF" />
-</p>
-
-<p><em>Software and tools</em>
-<img src="https://img.shields.io/badge/VS%20Code-05122A?style=flat&logo=visualstudiocode&logoColor=007ACC" />
-<img src="https://img.shields.io/badge/Figma-05122A?style=flat&logo=figma&logoColor=F24E1E" />
-<img src="https://img.shields.io/badge/Notion-05122A?style=flat&logo=notion&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/XAMPP-05122A?style=flat&logo=xampp&logoColor=FB7A24" />
-<img src="https://img.shields.io/badge/NPM-05122A?style=flat&logo=npm&logoColor=CB3837" />
-<img src="https://img.shields.io/badge/Markdown-05122A?style=flat&logo=markdown&logoColor=FFFFFF" />
-</p>
+<table>
+  <tr>
+    <td width="280"><em>Programming languages</em></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-05122A?style=flat&logo=html5&logoColor=E34F26" />
+      <img src="https://img.shields.io/badge/CSS3-05122A?style=flat&logo=css3&logoColor=1572B6" />
+      <img src="https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript&logoColor=F7DF1E" />
+    </td>
+  </tr>
+  <tr>
+    <td width="280"><em>Frameworks and libraries</em></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-05122A?style=flat&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Node.js-05122A?style=flat&logo=nodedotjs&logoColor=339933" />
+      <img src="https://img.shields.io/badge/Express-05122A?style=flat&logo=express&logoColor=FFFFFF" />
+      <img src="https://img.shields.io/badge/Sass%20(SCSS)-05122A?style=flat&logo=sass&logoColor=CC6699" />
+    </td>
+  </tr>
+  <tr>
+    <td width="280"><em>Database, cloud hosting and version control</em></td>
+    <td>
+      <img src="https://img.shields.io/badge/MySQL-05122A?style=flat&logo=mysql&logoColor=4479A1" />
+      <img src="https://img.shields.io/badge/SQLite-05122A?style=flat&logo=sqlite&logoColor=003B57" />
+      <img src="https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql&logoColor=4169E1" />
+      <img src="https://img.shields.io/badge/Git-05122A?style=flat&logo=git&logoColor=F05032" />
+      <img src="https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github&logoColor=FFFFFF" />
+    </td>
+  </tr>
+  <tr>
+    <td width="280"><em>Software and tools</em></td>
+    <td>
+      <img src="https://img.shields.io/badge/VS%20Code-05122A?style=flat&logo=visualstudiocode&logoColor=007ACC" />
+      <img src="https://img.shields.io/badge/Figma-05122A?style=flat&logo=figma&logoColor=F24E1E" />
+      <img src="https://img.shields.io/badge/Notion-05122A?style=flat&logo=notion&logoColor=FFFFFF" />
+      <img src="https://img.shields.io/badge/XAMPP-05122A?style=flat&logo=xampp&logoColor=FB7A24" />
+      <img src="https://img.shields.io/badge/NPM-05122A?style=flat&logo=npm&logoColor=CB3837" />
+      <img src="https://img.shields.io/badge/Markdown-05122A?style=flat&logo=markdown&logoColor=FFFFFF" />
+    </td>
+  </tr>
+</table>
 
 ---
 
