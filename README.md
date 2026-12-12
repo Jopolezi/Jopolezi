@@ -1,53 +1,55 @@
-Hello, my name is João Polezi and I will tell you a little about myself. 
+<div style="">*Hi, i'm João Polezi* <img src="https://komarev.com/ghpvc/?username=Jopolezi&label=Profile%20views&color=orange&style=flat" alt="Jopolezi" /></div>
+---
 
-- 👨‍💻 I'm currently studying analyst and system development in Fatec Taquaritinga.
-- 🎓 I have a technical high school certificate in systems development from Etec de Ibitinga.
-- 📈 Front-end developer focused on creating responsive and accessible web experiences. Passionate about UI/UX and JavaScript frameworks. I started my journey into code in 2022.
+## About my development career
+I graduated in Systems Development from [Etec de Ibitinga](https://etecibitinga.cps.sp.gov.br/) in 2024 and in Analysis and Systems Development from [Fatec de Taquaritinga](https://fatectq.cps.sp.gov.br/) in 2026. I'm frontend developer focused on web development using React and i track for learning more about Artificial Intelligence, System Design and Architecture in general.
+---
 
-<div style="display: flex; flex-direction: row; margin-top: 30px;">
-<h1> Frameworks:</h1>
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-</div>
-  
-<div style="display: flex; flex-direction: row; margin-top: 5px;">  
-<h1>Language and Tools:</h1>
-    <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="JS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="PostgreSQL" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-plain.svg">
-    <img align="center" alt="Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-    <img align="center" alt="Sass" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg">
-    <img align="center" alt="Styled-Components" height="30" width="40" src="https://raw.githubusercontent.com/styled-components/brand/master/styled-components.png">
-    <img align="center" alt="Markdown" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/markdown/markdown-original.svg">
-</div>
+## Connect with me
+*I'm here!* 
 
+<a href="mailto:joaofranciscopolezi@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Jopolezi">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://wa.me/+5516997126943">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/joao-polezi">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/joao.polezi">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+---
 
-***
+## Tech stacks 
+*Programming languages*
+![HTML5](https://img.shields.io/badge/HTML5-05122A?style=flat&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-05122A?style=flat&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript&logoColor=F7DF1E)
+*Framework and libraries*
+![MySQL](https://img.shields.io/badge/MySQL-05122A?style=flat&logo=mysql&logoColor=4479A1)
+![SQLite](https://img.shields.io/badge/SQLite-05122A?style=flat&logo=sqlite&logoColor=003B57)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql&logoColor=4169E1)
+![Git](https://img.shields.io/badge/Git-05122A?style=flat&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github&logoColor=white)
+*Database, cloud and versioning*
+![MySQL](https://img.shields.io/badge/MySQL-05122A?style=flat&logo=mysql&logoColor=4479A1)
+![SQLite](https://img.shields.io/badge/SQLite-05122A?style=flat&logo=sqlite&logoColor=003B57)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql&logoColor=4169E1)
+![Git](https://img.shields.io/badge/Git-05122A?style=flat&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github&logoColor=white)
+*Software and tools*
+![Visual Studio Code](https://img.shields.io/badge/VS%20Code-05122A?style=flat&logo=visualstudiocode&logoColor=007ACC)
+![Figma](https://img.shields.io/badge/Figma-05122A?style=flat&logo=figma&logoColor=F24E1E)
+![Notion](https://img.shields.io/badge/Notion-05122A?style=flat&logo=notion&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-05122A?style=flat&logo=xampp&logoColor=FB7A24)
+![NPM](https://img.shields.io/badge/NPM-05122A?style=flat&logo=npm&logoColor=CB3837)
+![Markdown](https://img.shields.io/badge/Markdown-05122A?style=flat&logo=markdown&logoColor=white)
 
-### Stats and Graphics
-<div style="display: flex; justify-content: space-between; margin-top: 30px; width: 100%;">
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jopolezi&layout=compact&langs_count=7&theme=react&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9"/>
-</a>
+---
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Jopolezi&show_icons=true&theme=react&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
-</a>
-</div>
-<div>
-<a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jopolezi&theme=react-dark" alt="Contribution Graph" />
-</a>
-</div>
-
-***
-
-### Contact
-<div> 
-<a href="mailto:joao.francisco12123@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-</a>
-<a href="https://www.linkedin.com/in/joao-polezi/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>
-</div>
+*That's it, thank you*
