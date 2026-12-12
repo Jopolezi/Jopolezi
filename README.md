@@ -4,7 +4,7 @@
 
 <p><em><strong>About my development career</strong></em></p>
 
-<p><em>I graduated in Systems Development from <a href="https://etecibitinga.cps.sp.gov.br/">Etec de Ibitinga</a> in 2024 and in Analysis and Systems Development from <a href="https://fatectq.cps.sp.gov.br/">Fatec de Taquaritinga</a> in 2026. I'm a frontend developer focused on web development using React, and I track my progress by learning more about Artificial Intelligence, System Design and Architecture in general.</em></p>
+<p><em>I graduated in Systems Development from <a href="https://etecibitinga.cps.sp.gov.br/">Etec de Ibitinga</a> in 2024 and in Analysis and Systems Development from <a href="https://fatectq.cps.sp.gov.br/">Fatec de Taquaritinga</a> in 2026. I'm a frontend developer focused on web development using React, and I track my progress by learning more about Artificial Intelligence, System Design and Architecture in general. Futhermore, I available for hire.</em></p>
 
 ---
 
